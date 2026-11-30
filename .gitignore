@@ -1,0 +1,32 @@
+# ---- 虚拟环境（约 1.1 GB，28997 个文件，绝不入库）----
+.venv_export/
+.venv/
+venv/
+
+# ---- PyInstaller 打包产物 ----
+dist/
+dist_onedir/
+build/
+_mei_tmp/
+*.spec.bak
+
+# ---- 大文件压缩包（走 GitHub Release 附件，不进 git 历史）----
+dist.7z
+裂缝识别_单文件版.zip
+*.7z
+
+# ---- Python 缓存 ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ---- 运行输出 ----
+output/
+_mei_tmp*/
+
+# ---- 系统/编辑器 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

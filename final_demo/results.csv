@@ -1,0 +1,4 @@
+﻿文件名,裂缝数量,平均置信度,最高置信度,裂缝面积占比(%),标注图,掩膜图
+crack_multi.jpg,3,0.8560,0.8906,2.4948,E:\ai\best\final_demo\标注图\crack_multi_annotated.jpg,E:\ai\best\final_demo\掩膜图\crack_multi_mask.png
+crack_single.jpg,1,0.9121,0.9121,1.0981,E:\ai\best\final_demo\标注图\crack_single_annotated.jpg,E:\ai\best\final_demo\掩膜图\crack_single_mask.png
+no_crack.jpg,0,0.0000,0.0000,0.0000,E:\ai\best\final_demo\标注图\no_crack_annotated.jpg,E:\ai\best\final_demo\掩膜图\no_crack_mask.png
